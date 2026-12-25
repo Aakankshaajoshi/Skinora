@@ -1,0 +1,616 @@
+{
+  "task": "conditions",
+  "classes": [
+    "acne",
+    "rosacea",
+    "perioral_dermatitis",
+    "eczema_dermatitis",
+    "seborrheic_dermatitis",
+    "psoriasis",
+    "tinea",
+    "bacterial_infection",
+    "herpes_simplex",
+    "warts_molluscum",
+    "hyperpigmentation",
+    "vitiligo",
+    "lupus",
+    "actinic_keratosis",
+    "keratinocyte_carcinoma",
+    "melanoma",
+    "benign_growth"
+  ],
+  "test_counts": {
+    "acne": 59,
+    "rosacea": 54,
+    "perioral_dermatitis": 16,
+    "eczema_dermatitis": 34,
+    "seborrheic_dermatitis": 12,
+    "psoriasis": 80,
+    "tinea": 35,
+    "bacterial_infection": 25,
+    "herpes_simplex": 38,
+    "warts_molluscum": 35,
+    "hyperpigmentation": 35,
+    "vitiligo": 30,
+    "lupus": 30,
+    "actinic_keratosis": 38,
+    "keratinocyte_carcinoma": 37,
+    "melanoma": 45,
+    "benign_growth": 37
+  },
+  "models": {
+    "ResNet50": {
+      "n": 640,
+      "accuracy": 0.578125,
+      "balanced_accuracy": 0.564544,
+      "macro_f1": 0.554933,
+      "log_loss": 1.326561,
+      "ece": 0.043389,
+      "macro_auroc": 0.933625,
+      "top3_accuracy": 0.825,
+      "priority_auroc": 0.917644,
+      "accuracy_ci95": [
+        0.534771,
+        0.621952
+      ],
+      "macro_f1_ci95": [
+        0.504684,
+        0.592609
+      ]
+    },
+    "EfficientNetV2-S": {
+      "n": 640,
+      "accuracy": 0.65625,
+      "balanced_accuracy": 0.626624,
+      "macro_f1": 0.627456,
+      "log_loss": 1.094282,
+      "ece": 0.069544,
+      "macro_auroc": 0.950301,
+      "top3_accuracy": 0.884375,
+      "priority_auroc": 0.958622,
+      "accuracy_ci95": [
+        0.615997,
+        0.697501
+      ],
+      "macro_f1_ci95": [
+        0.576689,
+        0.667048
+      ]
+    },
+    "TinyViT-21M": {
+      "n": 640,
+      "accuracy": 0.707812,
+      "balanced_accuracy": 0.678483,
+      "macro_f1": 0.672316,
+      "log_loss": 0.966298,
+      "ece": 0.049966,
+      "macro_auroc": 0.96205,
+      "top3_accuracy": 0.892188,
+      "priority_auroc": 0.968878,
+      "accuracy_ci95": [
+        0.668253,
+        0.74498
+      ],
+      "macro_f1_ci95": [
+        0.624417,
+        0.709956
+      ]
+    }
+  },
+  "ensemble": {
+    "n": 640,
+    "accuracy": 0.723437,
+    "balanced_accuracy": 0.689916,
+    "macro_f1": 0.690134,
+    "log_loss": 0.916035,
+    "ece": 0.049165,
+    "macro_auroc": 0.966861,
+    "top3_accuracy": 0.910937,
+    "priority_auroc": 0.971394,
+    "accuracy_ci95": [
+      0.683955,
+      0.762638
+    ],
+    "macro_f1_ci95": [
+      0.643962,
+      0.728061
+    ]
+  },
+  "validation": {
+    "ResNet50": {
+      "n": 639,
+      "accuracy": 0.602504,
+      "balanced_accuracy": 0.588061,
+      "macro_f1": 0.583272,
+      "log_loss": 1.297247,
+      "ece": 0.043475,
+      "macro_auroc": 0.936635,
+      "top3_accuracy": 0.830986,
+      "priority_auroc": 0.943642
+    },
+    "EfficientNetV2-S": {
+      "n": 639,
+      "accuracy": 0.744914,
+      "balanced_accuracy": 0.728334,
+      "macro_f1": 0.724064,
+      "log_loss": 0.85288,
+      "ece": 0.026648,
+      "macro_auroc": 0.969518,
+      "top3_accuracy": 0.921753,
+      "priority_auroc": 0.975466
+    },
+    "TinyViT-21M": {
+      "n": 639,
+      "accuracy": 0.751174,
+      "balanced_accuracy": 0.747219,
+      "macro_f1": 0.74202,
+      "log_loss": 0.800006,
+      "ece": 0.023126,
+      "macro_auroc": 0.976495,
+      "top3_accuracy": 0.923318,
+      "priority_auroc": 0.985437
+    },
+    "ensemble": {
+      "n": 639,
+      "accuracy": 0.780908,
+      "balanced_accuracy": 0.765683,
+      "macro_f1": 0.758826,
+      "log_loss": 0.723487,
+      "ece": 0.036169,
+      "macro_auroc": 0.980462,
+      "top3_accuracy": 0.932707,
+      "priority_auroc": 0.985999
+    }
+  },
+  "abstention": {
+    "threshold": 0.69,
+    "test_coverage": 0.6547,
+    "test_accuracy_when_accepted": 0.8544
+  },
+  "per_class": {
+    "acne": {
+      "precision": 0.75,
+      "recall": 0.8136,
+      "f1-score": 0.7805,
+      "support": 59
+    },
+    "rosacea": {
+      "precision": 0.6875,
+      "recall": 0.8148,
+      "f1-score": 0.7458,
+      "support": 54
+    },
+    "perioral_dermatitis": {
+      "precision": 0.5789,
+      "recall": 0.6875,
+      "f1-score": 0.6286,
+      "support": 16
+    },
+    "eczema_dermatitis": {
+      "precision": 0.6429,
+      "recall": 0.5294,
+      "f1-score": 0.5806,
+      "support": 34
+    },
+    "seborrheic_dermatitis": {
+      "precision": 0.3333,
+      "recall": 0.3333,
+      "f1-score": 0.3333,
+      "support": 12
+    },
+    "psoriasis": {
+      "precision": 0.8684,
+      "recall": 0.825,
+      "f1-score": 0.8462,
+      "support": 80
+    },
+    "tinea": {
+      "precision": 0.6571,
+      "recall": 0.6571,
+      "f1-score": 0.6571,
+      "support": 35
+    },
+    "bacterial_infection": {
+      "precision": 0.6818,
+      "recall": 0.6,
+      "f1-score": 0.6383,
+      "support": 25
+    },
+    "herpes_simplex": {
+      "precision": 0.6923,
+      "recall": 0.7105,
+      "f1-score": 0.7013,
+      "support": 38
+    },
+    "warts_molluscum": {
+      "precision": 0.6383,
+      "recall": 0.8571,
+      "f1-score": 0.7317,
+      "support": 35
+    },
+    "hyperpigmentation": {
+      "precision": 0.6875,
+      "recall": 0.6286,
+      "f1-score": 0.6567,
+      "support": 35
+    },
+    "vitiligo": {
+      "precision": 0.9286,
+      "recall": 0.8667,
+      "f1-score": 0.8966,
+      "support": 30
+    },
+    "lupus": {
+      "precision": 0.7083,
+      "recall": 0.5667,
+      "f1-score": 0.6296,
+      "support": 30
+    },
+    "actinic_keratosis": {
+      "precision": 0.7838,
+      "recall": 0.7632,
+      "f1-score": 0.7733,
+      "support": 38
+    },
+    "keratinocyte_carcinoma": {
+      "precision": 0.641,
+      "recall": 0.6757,
+      "f1-score": 0.6579,
+      "support": 37
+    },
+    "melanoma": {
+      "precision": 0.7778,
+      "recall": 0.7778,
+      "f1-score": 0.7778,
+      "support": 45
+    },
+    "benign_growth": {
+      "precision": 0.7931,
+      "recall": 0.6216,
+      "f1-score": 0.697,
+      "support": 37
+    }
+  },
+  "confusion_matrix": [
+    [
+      48,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      2,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      4,
+      44,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      18,
+      1,
+      3,
+      3,
+      0,
+      0,
+      2,
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      1,
+      0,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      3,
+      66,
+      3,
+      1,
+      0,
+      2,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      1,
+      0,
+      2,
+      23,
+      1,
+      3,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      2,
+      1,
+      0,
+      1,
+      15,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      27,
+      3,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      30,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      3,
+      2,
+      1,
+      1,
+      1,
+      0,
+      2,
+      0,
+      0,
+      2,
+      22,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      2,
+      26,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      17,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      3,
+      0,
+      1,
+      29,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      4,
+      25,
+      2,
+      1
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      35,
+      4
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      7,
+      4,
+      23
+    ]
+  ],
+  "by_source": {
+    "dermnet": {
+      "n": 519,
+      "accuracy": 0.6802
+    },
+    "web": {
+      "n": 121,
+      "accuracy": 0.9091
+    }
+  },
+  "priority_flag": {
+    "cutoff": 0.201,
+    "sensitivity": 0.9167,
+    "specificity": 0.9212,
+    "positives": 120,
+    "negatives": 520
+  }
+}

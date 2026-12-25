@@ -1,0 +1,9 @@
+class,precision,recall,f1_score,support
+mild,0.6989,0.6311,0.6633,103
+moderate,0.656,0.6457,0.6508,127
+severe,0.325,0.3611,0.3421,36
+very_severe,0.6176,0.8077,0.7,26
+
+macro_avg,0.5744,0.6114,0.589,292
+weighted_avg,0.6269,0.6199,0.6215,292
+accuracy,,,0.6199,292

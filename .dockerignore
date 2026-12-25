@@ -1,0 +1,9 @@
+**/node_modules
+**/__pycache__
+**/*.db
+**/.secret_key
+**/uploads
+frontend/dist
+backend/data
+.git
+.env

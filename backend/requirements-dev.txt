@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8
+matplotlib>=3.8
+scikit-learn>=1.5
+datasets>=3.2

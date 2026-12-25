@@ -1,1 +1,54 @@
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Downloaded datasets and caches
+data/
+!backend/data/
+!backend/data/**
+datasets/
+.cache/
+huggingface_cache/
+**/train-*.parquet
+
+# Training outputs and temporary files
+*.log
+*.tmp
+runs/
+outputs/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model checkpoints (the final models in backend/models/skin are kept with Git LFS)
+*.pth
+*.pt
+*.ckpt
+!backend/models/skin/*.pt
+
+# Runtime files
+backend/uploads/
+.secret_key
 backend/models/skin/*.pt

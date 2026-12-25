@@ -1,0 +1,210 @@
+{
+  "task": "acne",
+  "classes": [
+    "mild",
+    "moderate",
+    "severe",
+    "very_severe"
+  ],
+  "test_counts": {
+    "mild": 41,
+    "moderate": 51,
+    "severe": 14,
+    "very_severe": 8
+  },
+  "models": {
+    "ResNet50": {
+      "n": 114,
+      "accuracy": 0.710526,
+      "balanced_accuracy": 0.776653,
+      "macro_f1": 0.734886,
+      "log_loss": 0.67827,
+      "ece": 0.112088,
+      "macro_auroc": 0.899267,
+      "within_one_grade": 0.991228,
+      "quadratic_kappa": 0.793707,
+      "mae": 0.298246,
+      "accuracy_ci95": [
+        0.620357,
+        0.791322
+      ],
+      "macro_f1_ci95": [
+        0.604231,
+        0.821698
+      ]
+    },
+    "EfficientNetV2-S": {
+      "n": 114,
+      "accuracy": 0.745614,
+      "balanced_accuracy": 0.750418,
+      "macro_f1": 0.764457,
+      "log_loss": 0.671912,
+      "ece": 0.057262,
+      "macro_auroc": 0.906737,
+      "within_one_grade": 1.0,
+      "quadratic_kappa": 0.819008,
+      "mae": 0.254386,
+      "accuracy_ci95": [
+        0.645455,
+        0.834785
+      ],
+      "macro_f1_ci95": [
+        0.65969,
+        0.852356
+      ]
+    },
+    "TinyViT-21M": {
+      "n": 114,
+      "accuracy": 0.789474,
+      "balanced_accuracy": 0.838705,
+      "macro_f1": 0.820067,
+      "log_loss": 0.484334,
+      "ece": 0.060911,
+      "macro_auroc": 0.946423,
+      "within_one_grade": 1.0,
+      "quadratic_kappa": 0.86748,
+      "mae": 0.210526,
+      "accuracy_ci95": [
+        0.709091,
+        0.860876
+      ],
+      "macro_f1_ci95": [
+        0.722393,
+        0.883755
+      ]
+    }
+  },
+  "ensemble": {
+    "n": 114,
+    "accuracy": 0.763158,
+    "balanced_accuracy": 0.786133,
+    "macro_f1": 0.794432,
+    "log_loss": 0.586738,
+    "ece": 0.05887,
+    "macro_auroc": 0.925064,
+    "within_one_grade": 1.0,
+    "quadratic_kappa": 0.833963,
+    "mae": 0.236842,
+    "accuracy_ci95": [
+      0.677959,
+      0.83964
+    ],
+    "macro_f1_ci95": [
+      0.709647,
+      0.859771
+    ]
+  },
+  "validation": {
+    "ResNet50": {
+      "n": 113,
+      "accuracy": 0.672566,
+      "balanced_accuracy": 0.727854,
+      "macro_f1": 0.672546,
+      "log_loss": 0.74344,
+      "ece": 0.1328,
+      "macro_auroc": 0.867775,
+      "within_one_grade": 1.0,
+      "quadratic_kappa": 0.800363,
+      "mae": 0.327434
+    },
+    "EfficientNetV2-S": {
+      "n": 113,
+      "accuracy": 0.752212,
+      "balanced_accuracy": 0.773085,
+      "macro_f1": 0.775469,
+      "log_loss": 0.61447,
+      "ece": 0.14271,
+      "macro_auroc": 0.914984,
+      "within_one_grade": 1.0,
+      "quadratic_kappa": 0.825,
+      "mae": 0.247788
+    },
+    "TinyViT-21M": {
+      "n": 113,
+      "accuracy": 0.734513,
+      "balanced_accuracy": 0.757404,
+      "macro_f1": 0.721983,
+      "log_loss": 0.583396,
+      "ece": 0.068678,
+      "macro_auroc": 0.920725,
+      "within_one_grade": 1.0,
+      "quadratic_kappa": 0.837223,
+      "mae": 0.265487
+    },
+    "ensemble": {
+      "n": 113,
+      "accuracy": 0.752212,
+      "balanced_accuracy": 0.799433,
+      "macro_f1": 0.789296,
+      "log_loss": 0.586349,
+      "ece": 0.13458,
+      "macro_auroc": 0.922033,
+      "within_one_grade": 1.0,
+      "quadratic_kappa": 0.829709,
+      "mae": 0.247788
+    }
+  },
+  "abstention": {
+    "threshold": 0.79,
+    "test_coverage": 0.4474,
+    "test_accuracy_when_accepted": 0.8431
+  },
+  "per_class": {
+    "mild": {
+      "precision": 0.871,
+      "recall": 0.6585,
+      "f1-score": 0.75,
+      "support": 41
+    },
+    "moderate": {
+      "precision": 0.6935,
+      "recall": 0.8431,
+      "f1-score": 0.7611,
+      "support": 51
+    },
+    "severe": {
+      "precision": 0.6923,
+      "recall": 0.6429,
+      "f1-score": 0.6667,
+      "support": 14
+    },
+    "very_severe": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8
+    }
+  },
+  "confusion_matrix": [
+    [
+      27,
+      14,
+      0,
+      0
+    ],
+    [
+      4,
+      43,
+      4,
+      0
+    ],
+    [
+      0,
+      5,
+      9,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      8
+    ]
+  ],
+  "by_source": {
+    "acne04": {
+      "n": 114,
+      "accuracy": 0.7632
+    }
+  }
+}

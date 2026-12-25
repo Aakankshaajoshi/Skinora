@@ -1,0 +1,118 @@
+{
+  "config": {
+    "task": "acne",
+    "backbone": "resnet50",
+    "epochs": "12",
+    "batch": "16",
+    "size": "320",
+    "lr": "0.00015",
+    "head_lr": "0.002",
+    "mixup": "0.2",
+    "workers": "0",
+    "seed": "42"
+  },
+  "train_counts": {
+    "mild": 189,
+    "moderate": 238,
+    "severe": 62,
+    "very_severe": 36
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.0166,
+      "val_loss": 1.1756,
+      "val_accuracy": 0.3982,
+      "val_macro_f1": 0.2576,
+      "minutes": 1.1
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.7328,
+      "val_loss": 1.1019,
+      "val_accuracy": 0.4513,
+      "val_macro_f1": 0.2914,
+      "minutes": 2.2
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.5558,
+      "val_loss": 1.0329,
+      "val_accuracy": 0.5575,
+      "val_macro_f1": 0.5171,
+      "minutes": 3.3
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.4171,
+      "val_loss": 0.9752,
+      "val_accuracy": 0.5752,
+      "val_macro_f1": 0.5712,
+      "minutes": 4.4
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.2183,
+      "val_loss": 0.9199,
+      "val_accuracy": 0.5752,
+      "val_macro_f1": 0.5562,
+      "minutes": 5.5
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.2258,
+      "val_loss": 0.8821,
+      "val_accuracy": 0.6018,
+      "val_macro_f1": 0.6013,
+      "minutes": 6.7
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.1397,
+      "val_loss": 0.862,
+      "val_accuracy": 0.5841,
+      "val_macro_f1": 0.5901,
+      "minutes": 7.8
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.1301,
+      "val_loss": 0.8607,
+      "val_accuracy": 0.6106,
+      "val_macro_f1": 0.6304,
+      "minutes": 8.9
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.1193,
+      "val_loss": 0.8499,
+      "val_accuracy": 0.6195,
+      "val_macro_f1": 0.6407,
+      "minutes": 10.0
+    },
+    {
+      "epoch": 10,
+      "train_loss": 1.1077,
+      "val_loss": 0.8284,
+      "val_accuracy": 0.6283,
+      "val_macro_f1": 0.644,
+      "minutes": 11.1
+    },
+    {
+      "epoch": 11,
+      "train_loss": 1.1111,
+      "val_loss": 0.8251,
+      "val_accuracy": 0.6018,
+      "val_macro_f1": 0.6005,
+      "minutes": 12.2
+    },
+    {
+      "epoch": 12,
+      "train_loss": 1.1738,
+      "val_loss": 0.8231,
+      "val_accuracy": 0.6195,
+      "val_macro_f1": 0.632,
+      "minutes": 13.4
+    }
+  ]
+}

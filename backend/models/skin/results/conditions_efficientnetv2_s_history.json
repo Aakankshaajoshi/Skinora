@@ -1,0 +1,91 @@
+{
+  "config": {
+    "task": "conditions",
+    "backbone": "efficientnetv2_s",
+    "epochs": "7",
+    "batch": "32",
+    "size": "224",
+    "lr": "0.0002",
+    "head_lr": "0.002",
+    "mixup": "0.2",
+    "workers": "0",
+    "seed": "42"
+  },
+  "train_counts": {
+    "acne": 289,
+    "rosacea": 250,
+    "perioral_dermatitis": 81,
+    "eczema_dermatitis": 182,
+    "seborrheic_dermatitis": 59,
+    "psoriasis": 233,
+    "tinea": 185,
+    "bacterial_infection": 125,
+    "herpes_simplex": 177,
+    "warts_molluscum": 185,
+    "hyperpigmentation": 172,
+    "vitiligo": 140,
+    "lupus": 139,
+    "actinic_keratosis": 180,
+    "keratinocyte_carcinoma": 182,
+    "melanoma": 215,
+    "benign_growth": 183
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.3309,
+      "val_loss": 1.5743,
+      "val_accuracy": 0.5227,
+      "val_macro_f1": 0.5071,
+      "minutes": 4.6
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.7297,
+      "val_loss": 1.1722,
+      "val_accuracy": 0.6385,
+      "val_macro_f1": 0.6219,
+      "minutes": 9.4
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.5382,
+      "val_loss": 1.0804,
+      "val_accuracy": 0.6792,
+      "val_macro_f1": 0.6608,
+      "minutes": 14.3
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.235,
+      "val_loss": 0.9883,
+      "val_accuracy": 0.7089,
+      "val_macro_f1": 0.6883,
+      "minutes": 19.1
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.2648,
+      "val_loss": 0.9645,
+      "val_accuracy": 0.7167,
+      "val_macro_f1": 0.6974,
+      "minutes": 24.2
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.1531,
+      "val_loss": 0.9319,
+      "val_accuracy": 0.723,
+      "val_macro_f1": 0.7013,
+      "minutes": 29.0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.121,
+      "val_loss": 0.9209,
+      "val_accuracy": 0.7246,
+      "val_macro_f1": 0.7015,
+      "minutes": 33.7
+    }
+  ]
+}

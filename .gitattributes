@@ -1,0 +1,2 @@
+backend/models/skin/*.pt filter=lfs diff=lfs merge=lfs -text
+backend/models/skin/*.onnx filter=lfs diff=lfs merge=lfs -text

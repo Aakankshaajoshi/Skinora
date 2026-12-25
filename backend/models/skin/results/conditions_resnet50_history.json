@@ -1,0 +1,107 @@
+{
+  "config": {
+    "task": "conditions",
+    "backbone": "resnet50",
+    "epochs": "9",
+    "batch": "32",
+    "size": "224",
+    "lr": "0.0002",
+    "head_lr": "0.002",
+    "mixup": "0.2",
+    "workers": "0",
+    "seed": "42"
+  },
+  "train_counts": {
+    "acne": 289,
+    "rosacea": 250,
+    "perioral_dermatitis": 81,
+    "eczema_dermatitis": 182,
+    "seborrheic_dermatitis": 59,
+    "psoriasis": 233,
+    "tinea": 185,
+    "bacterial_infection": 125,
+    "herpes_simplex": 177,
+    "warts_molluscum": 185,
+    "hyperpigmentation": 172,
+    "vitiligo": 140,
+    "lupus": 139,
+    "actinic_keratosis": 180,
+    "keratinocyte_carcinoma": 182,
+    "melanoma": 215,
+    "benign_growth": 183
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.6047,
+      "val_loss": 2.1936,
+      "val_accuracy": 0.3286,
+      "val_macro_f1": 0.2806,
+      "minutes": 3.3
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.1387,
+      "val_loss": 1.7634,
+      "val_accuracy": 0.4554,
+      "val_macro_f1": 0.4219,
+      "minutes": 6.6
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.9252,
+      "val_loss": 1.6022,
+      "val_accuracy": 0.5149,
+      "val_macro_f1": 0.485,
+      "minutes": 10.2
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.8177,
+      "val_loss": 1.5144,
+      "val_accuracy": 0.5336,
+      "val_macro_f1": 0.5034,
+      "minutes": 13.7
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.6903,
+      "val_loss": 1.435,
+      "val_accuracy": 0.5618,
+      "val_macro_f1": 0.5323,
+      "minutes": 17.1
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.7114,
+      "val_loss": 1.4051,
+      "val_accuracy": 0.5728,
+      "val_macro_f1": 0.5488,
+      "minutes": 20.7
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.6375,
+      "val_loss": 1.3738,
+      "val_accuracy": 0.5853,
+      "val_macro_f1": 0.5591,
+      "minutes": 23.8
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.577,
+      "val_loss": 1.3533,
+      "val_accuracy": 0.579,
+      "val_macro_f1": 0.5549,
+      "minutes": 27.1
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.5458,
+      "val_loss": 1.3524,
+      "val_accuracy": 0.5806,
+      "val_macro_f1": 0.5526,
+      "minutes": 30.4
+    }
+  ]
+}

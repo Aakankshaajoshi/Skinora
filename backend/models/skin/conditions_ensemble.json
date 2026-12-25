@@ -1,0 +1,78 @@
+{
+  "task": "conditions",
+  "classes": [
+    "acne",
+    "rosacea",
+    "perioral_dermatitis",
+    "eczema_dermatitis",
+    "seborrheic_dermatitis",
+    "psoriasis",
+    "tinea",
+    "bacterial_infection",
+    "herpes_simplex",
+    "warts_molluscum",
+    "hyperpigmentation",
+    "vitiligo",
+    "lupus",
+    "actinic_keratosis",
+    "keratinocyte_carcinoma",
+    "melanoma",
+    "benign_growth"
+  ],
+  "backbones": [
+    "resnet50",
+    "efficientnetv2_s",
+    "tinyvit_21m"
+  ],
+  "temperatures": {
+    "resnet50": 0.732,
+    "efficientnetv2_s": 0.782,
+    "tinyvit_21m": 0.765
+  },
+  "weights": {
+    "resnet50": 0.1,
+    "efficientnetv2_s": 0.4,
+    "tinyvit_21m": 0.5
+  },
+  "ensemble_temperature": 0.799,
+  "threshold": 0.69,
+  "priority_cutoff": 0.201,
+  "display": {
+    "acne": "Acne",
+    "rosacea": "Rosacea",
+    "perioral_dermatitis": "Perioral dermatitis",
+    "eczema_dermatitis": "Eczema / atopic dermatitis",
+    "seborrheic_dermatitis": "Seborrheic dermatitis",
+    "psoriasis": "Psoriasis",
+    "tinea": "Fungal infection (tinea)",
+    "bacterial_infection": "Impetigo / folliculitis",
+    "herpes_simplex": "Herpes simplex (cold sore)",
+    "warts_molluscum": "Warts / molluscum",
+    "hyperpigmentation": "Melasma / sun-related pigmentation",
+    "vitiligo": "Vitiligo",
+    "lupus": "Cutaneous lupus",
+    "actinic_keratosis": "Actinic keratosis",
+    "keratinocyte_carcinoma": "Basal / squamous cell carcinoma",
+    "melanoma": "Melanoma",
+    "benign_growth": "Benign mole / keratosis"
+  },
+  "triage": {
+    "acne": "routine",
+    "rosacea": "routine",
+    "perioral_dermatitis": "routine",
+    "eczema_dermatitis": "routine",
+    "seborrheic_dermatitis": "routine",
+    "psoriasis": "routine",
+    "tinea": "clinic",
+    "bacterial_infection": "clinic",
+    "herpes_simplex": "clinic",
+    "warts_molluscum": "routine",
+    "hyperpigmentation": "routine",
+    "vitiligo": "routine",
+    "lupus": "clinic",
+    "actinic_keratosis": "priority",
+    "keratinocyte_carcinoma": "priority",
+    "melanoma": "priority",
+    "benign_growth": "routine"
+  }
+}

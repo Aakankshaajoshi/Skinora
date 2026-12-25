@@ -1,0 +1,26 @@
+{
+  "task": "acne",
+  "classes": [
+    "mild",
+    "moderate",
+    "severe",
+    "very_severe"
+  ],
+  "backbones": [
+    "resnet50",
+    "efficientnetv2_s",
+    "tinyvit_21m"
+  ],
+  "temperatures": {
+    "resnet50": 0.474,
+    "efficientnetv2_s": 0.602,
+    "tinyvit_21m": 0.589
+  },
+  "weights": {
+    "resnet50": 0.2,
+    "efficientnetv2_s": 0.7,
+    "tinyvit_21m": 0.1
+  },
+  "ensemble_temperature": 0.817,
+  "threshold": 0.79
+}

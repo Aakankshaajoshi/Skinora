@@ -1,0 +1,641 @@
+file,source,true,predicted,confidence
+acne-cystic-20.jpg,dermnet,acne,acne,0.9869
+acne-open-comedo-26.jpg,dermnet,acne,perioral_dermatitis,0.5037
+acne-pustular-71.jpg,dermnet,acne,acne,0.8912
+acne-open-comedo-14.jpg,dermnet,acne,acne,0.8824
+acne-excoriated-12.jpg,dermnet,acne,acne,0.8136
+acne-cystic-144.jpg,dermnet,acne,acne,0.541
+acne-open-comedo-66.jpg,dermnet,acne,acne,0.5893
+acne-pustular-21.jpg,dermnet,acne,acne,0.9847
+acne-closed-comedo-16.jpg,dermnet,acne,acne,0.6762
+acne-cystic-120.jpg,dermnet,acne,acne,0.4904
+acne-cystic-95.jpg,dermnet,acne,acne,0.7359
+acne-cystic-21.jpg,dermnet,acne,acne,0.9828
+acne-pustular-57.jpg,dermnet,acne,acne,0.9046
+acne-excoriated-4.jpg,dermnet,acne,lupus,0.3093
+acne-closed-comedo-17.jpg,dermnet,acne,warts_molluscum,0.4829
+acne-cystic-44.jpg,dermnet,acne,herpes_simplex,0.8836
+acne-cystic-19.jpg,dermnet,acne,acne,0.9884
+acne-cystic-115.jpg,dermnet,acne,acne,0.9894
+acne-cystic-111.jpg,dermnet,acne,rosacea,0.6895
+acne-cystic-2.jpg,dermnet,acne,eczema_dermatitis,0.8781
+acne-excoriated-2.jpg,dermnet,acne,acne,0.7598
+acne-cystic-48.jpg,dermnet,acne,acne,0.7186
+acne-cystic-138.jpg,dermnet,acne,acne,0.9366
+acne-pustular-31.jpg,dermnet,acne,acne,0.969
+acne-pustular-17.jpg,dermnet,acne,acne,0.984
+acne-excoriated-13.jpg,dermnet,acne,acne,0.6779
+acne-cystic-132.jpg,dermnet,acne,acne,0.9095
+acne-cystic-107.jpg,dermnet,acne,acne,0.3629
+acne-cystic-130.jpg,dermnet,acne,acne,0.9976
+acne-closed-comedo-32.jpg,dermnet,acne,acne,0.897
+acne-cystic-45.jpg,dermnet,acne,bacterial_infection,0.5239
+acne-pustular-29.jpg,dermnet,acne,acne,0.9854
+acne-pustular-25.jpg,dermnet,acne,acne,0.9183
+acne-open-comedo-68.jpg,dermnet,acne,acne,0.9725
+acne-cystic-96.jpg,dermnet,acne,acne,0.7977
+acne-pustular-24.jpg,dermnet,acne,acne,0.9898
+acne-cystic-145.jpg,dermnet,acne,bacterial_infection,0.646
+acne-cystic-86.jpg,dermnet,acne,acne,0.9897
+rosacea-nose-14.jpg,dermnet,rosacea,rosacea,0.9735
+rosacea-nose-23.jpg,dermnet,rosacea,herpes_simplex,0.7948
+rosacea-nose-16.jpg,dermnet,rosacea,rosacea,0.9624
+rosacea-87.jpg,dermnet,rosacea,rosacea,0.9631
+rosacea-60.jpg,dermnet,rosacea,rosacea,0.9882
+rosacea-nose-49.jpg,dermnet,rosacea,rosacea,0.8375
+rosacea-nose-64.jpg,dermnet,rosacea,rosacea,0.9811
+rosacea-nose-50.jpg,dermnet,rosacea,rosacea,0.8106
+rosacea-57.jpg,dermnet,rosacea,rosacea,0.8113
+rosacea-nose-65.jpg,dermnet,rosacea,rosacea,0.9905
+rosacea-nose-59.jpg,dermnet,rosacea,rosacea,0.9482
+rosacea-63.jpg,dermnet,rosacea,rosacea,0.9215
+rosacea-3.jpg,dermnet,rosacea,rosacea,0.5239
+rosacea-79.jpg,dermnet,rosacea,rosacea,0.9831
+rosacea-1.jpg,dermnet,rosacea,rosacea,0.5958
+rosacea-62.jpg,dermnet,rosacea,seborrheic_dermatitis,0.5007
+rosacea-95.jpg,dermnet,rosacea,rosacea,0.9839
+rosacea-72.jpg,dermnet,rosacea,lupus,0.5815
+rosacea-61.jpg,dermnet,rosacea,rosacea,0.9676
+rosacea-nose-56.jpg,dermnet,rosacea,rosacea,0.9802
+rosacea-118.jpg,dermnet,rosacea,rosacea,0.9879
+rosacea-nose-57.jpg,dermnet,rosacea,rosacea,0.5366
+07RosaceaK02165.jpg,dermnet,rosacea,acne,0.6033
+rosacea-111.jpg,dermnet,rosacea,bacterial_infection,0.28
+rosacea-nose-52.jpg,dermnet,rosacea,rosacea,0.8566
+rosacea-48.jpg,dermnet,rosacea,rosacea,0.462
+07RosaceaK02166.jpg,dermnet,rosacea,acne,0.5769
+rosacea-103.jpg,dermnet,rosacea,rosacea,0.9907
+rosacea-nose-35.jpg,dermnet,rosacea,herpes_simplex,0.519
+rosacea-94.jpg,dermnet,rosacea,rosacea,0.8884
+rosacea-nose-21.jpg,dermnet,rosacea,rosacea,0.9754
+rosacea-73.jpg,dermnet,rosacea,rosacea,0.5039
+perioral-dermatitis-9.jpg,dermnet,perioral_dermatitis,perioral_dermatitis,0.8346
+perioral-dermatitis-18.jpg,dermnet,perioral_dermatitis,perioral_dermatitis,0.7798
+perioral-dermatitis-87.jpg,dermnet,perioral_dermatitis,perioral_dermatitis,0.8303
+perioral-dermatitis-100.jpg,dermnet,perioral_dermatitis,perioral_dermatitis,0.9129
+perioral-dermatitis-97.jpg,dermnet,perioral_dermatitis,perioral_dermatitis,0.9551
+perioral-dermatitis-137.jpg,dermnet,perioral_dermatitis,rosacea,0.7494
+perioral-dermatitis-22.jpg,dermnet,perioral_dermatitis,hyperpigmentation,0.7364
+perioral-dermatitis-105.jpg,dermnet,perioral_dermatitis,perioral_dermatitis,0.9644
+perioral-dermatitis-109.jpg,dermnet,perioral_dermatitis,acne,0.3798
+perioral-dermatitis-130.jpg,dermnet,perioral_dermatitis,perioral_dermatitis,0.7958
+perioral-dermatitis-102.jpg,dermnet,perioral_dermatitis,herpes_simplex,0.9328
+perioral-dermatitis-131.jpg,dermnet,perioral_dermatitis,acne,0.2478
+perioral-dermatitis-115.jpg,dermnet,perioral_dermatitis,perioral_dermatitis,0.9196
+perioral-dermatitis-113.jpg,dermnet,perioral_dermatitis,perioral_dermatitis,0.3048
+perioral-dermatitis-48.jpg,dermnet,perioral_dermatitis,perioral_dermatitis,0.9771
+perioral-dermatitis-128.jpg,dermnet,perioral_dermatitis,perioral_dermatitis,0.8464
+05AtopicDerm1103.jpg,dermnet,eczema_dermatitis,psoriasis,0.9007
+eczema-subacute-49.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.9263
+eczema-leg-8.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.6235
+eczema-leg-18.jpg,dermnet,eczema_dermatitis,hyperpigmentation,0.9222
+eczema-nummular-13.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.4577
+eczema-lids-11.jpg,dermnet,eczema_dermatitis,seborrheic_dermatitis,0.5917
+eczema-nummular-182.jpg,dermnet,eczema_dermatitis,tinea,0.4265
+05atopicChild082806.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.9159
+05atopicDerm0328053.jpg,dermnet,eczema_dermatitis,warts_molluscum,0.6612
+eczema-nummular-177.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.8413
+05Atopic12060412.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.9751
+05atopicFace1003052.jpg,dermnet,eczema_dermatitis,acne,0.9409
+eczema-subacute-78.jpg,dermnet,eczema_dermatitis,tinea,0.4766
+eczema-face-11.jpg,dermnet,eczema_dermatitis,perioral_dermatitis,0.6115
+eczema-nummular-133.jpg,dermnet,eczema_dermatitis,warts_molluscum,0.3629
+eczema-nummular-131.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.3912
+eczema-lids-10.jpg,dermnet,eczema_dermatitis,psoriasis,0.7471
+eczema-subacute-113.jpg,dermnet,eczema_dermatitis,lupus,0.4278
+eczema-subacute-3.jpg,dermnet,eczema_dermatitis,psoriasis,0.6783
+eczema-arms-11.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.6948
+eczema-subacute-86.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.7274
+eczema-nummular-142.jpg,dermnet,eczema_dermatitis,tinea,0.64
+eczema-nummular-15.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.9193
+eczema-subacute-106.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.8848
+eczema-subacute-62.jpg,dermnet,eczema_dermatitis,actinic_keratosis,0.5324
+05atopicFoot080105.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.8727
+05atopicDerm040405ok2.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.8721
+eczema-nummular-202.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.4478
+05atopicFace100305.jpg,dermnet,eczema_dermatitis,acne,0.6324
+05AtopicFace0105043ok.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.8844
+eczema-subacute-50.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.4814
+05atopicAdult061906.jpg,dermnet,eczema_dermatitis,hyperpigmentation,0.4017
+05AtopicFace14.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.7274
+05atopic110705.jpg,dermnet,eczema_dermatitis,eczema_dermatitis,0.8731
+seborrheic-dermatitis-106.jpg,dermnet,seborrheic_dermatitis,seborrheic_dermatitis,0.7811
+seborrheic-dermatitis-141.jpg,dermnet,seborrheic_dermatitis,rosacea,0.7963
+seborrheic-dermatitis-154.jpg,dermnet,seborrheic_dermatitis,rosacea,0.664
+seborrheic-dermatitis-135.jpg,dermnet,seborrheic_dermatitis,psoriasis,0.7046
+seborrheic-dermatitis-139.jpg,dermnet,seborrheic_dermatitis,perioral_dermatitis,0.3304
+seborrheic-dermatitis-85.jpg,dermnet,seborrheic_dermatitis,seborrheic_dermatitis,0.7144
+seborrheic-dermatitis-81.jpg,dermnet,seborrheic_dermatitis,actinic_keratosis,0.9119
+seborrheic-dermatitis-107.jpg,dermnet,seborrheic_dermatitis,actinic_keratosis,0.4432
+seborrheic-dermatitis-138.jpg,dermnet,seborrheic_dermatitis,seborrheic_dermatitis,0.66
+seborrheic-dermatitis-142.jpg,dermnet,seborrheic_dermatitis,seborrheic_dermatitis,0.5116
+seborrheic-dermatitis-88.jpg,dermnet,seborrheic_dermatitis,rosacea,0.7495
+seborrheic-dermatitis-111.jpg,dermnet,seborrheic_dermatitis,psoriasis,0.5042
+Psoriasis-Guttate-36.jpg,dermnet,psoriasis,psoriasis,0.7283
+psoriasis-scalp-107.jpg,dermnet,psoriasis,psoriasis,0.9441
+psoriasis-scalp-57.jpg,dermnet,psoriasis,psoriasis,0.9497
+Psoriasis-inversus-13.jpg,dermnet,psoriasis,eczema_dermatitis,0.8185
+Psoriasis-inversus-21.jpg,dermnet,psoriasis,psoriasis,0.7643
+Psoriasis-Chronic-Plaque-158.jpg,dermnet,psoriasis,psoriasis,0.799
+Psoriasis-Guttate-102.jpg,dermnet,psoriasis,psoriasis,0.7485
+Psoriasis-Chronic-Plaque-13.jpg,dermnet,psoriasis,psoriasis,0.9361
+psoriasis-scalp-6.jpg,dermnet,psoriasis,psoriasis,0.8853
+Psoriasis-Chronic-Plaque-142.jpg,dermnet,psoriasis,psoriasis,0.7338
+Psoriasis-Chronic-Plaque-102.jpg,dermnet,psoriasis,psoriasis,0.2681
+Psoriasis-Chronic-Plaque-145.jpg,dermnet,psoriasis,psoriasis,0.4247
+Psoriasis-Guttate-79.jpg,dermnet,psoriasis,psoriasis,0.4579
+Psoriasis-Chronic-Plaque-147.jpg,dermnet,psoriasis,psoriasis,0.3032
+Psoriasis-Guttate-18.jpg,dermnet,psoriasis,psoriasis,0.8799
+psoriasis-scalp-84.jpg,dermnet,psoriasis,seborrheic_dermatitis,0.5707
+psoriasis-scalp-43.jpg,dermnet,psoriasis,psoriasis,0.5827
+Psoriasis-Guttate-11.jpg,dermnet,psoriasis,psoriasis,0.9591
+Psoriasis-inversus-9.jpg,dermnet,psoriasis,tinea,0.5183
+psoriasis-scalp-8.jpg,dermnet,psoriasis,seborrheic_dermatitis,0.5975
+psoriasis-scalp-104.jpg,dermnet,psoriasis,seborrheic_dermatitis,0.6209
+psoriasis-scalp-33.jpg,dermnet,psoriasis,psoriasis,0.518
+Psoriasis-Guttate-54.jpg,dermnet,psoriasis,bacterial_infection,0.563
+psoriasis-scalp-9.jpg,dermnet,psoriasis,psoriasis,0.9316
+psoriasis-scalp-22.jpg,dermnet,psoriasis,psoriasis,0.7944
+psoriasis-scalp-109.jpg,dermnet,psoriasis,hyperpigmentation,0.5585
+Psoriasis-Guttate-47.jpg,dermnet,psoriasis,warts_molluscum,0.5496
+Psoriasis-Chronic-Plaque-11.jpg,dermnet,psoriasis,psoriasis,0.9477
+Psoriasis-Chronic-Plaque-128.jpg,dermnet,psoriasis,psoriasis,0.4617
+Psoriasis-inversus-14.jpg,dermnet,psoriasis,eczema_dermatitis,0.6286
+Psoriasis-Chronic-Plaque-182.jpg,dermnet,psoriasis,psoriasis,0.9907
+psoriasis-scalp-76.jpg,dermnet,psoriasis,psoriasis,0.4733
+Psoriasis-Chronic-Plaque-89.jpg,dermnet,psoriasis,psoriasis,0.4941
+Psoriasis-Chronic-Plaque-19.jpg,dermnet,psoriasis,psoriasis,0.9273
+psoriasis-scalp-13.jpg,dermnet,psoriasis,lupus,0.4691
+Psoriasis-Chronic-Plaque-195.jpg,dermnet,psoriasis,psoriasis,0.9814
+Psoriasis-Chronic-Plaque-180.jpg,dermnet,psoriasis,psoriasis,0.81
+Psoriasis-Guttate-48.jpg,dermnet,psoriasis,warts_molluscum,0.6402
+Psoriasis-Chronic-Plaque-91.jpg,dermnet,psoriasis,eczema_dermatitis,0.3451
+Psoriasis-Chronic-Plaque-129.jpg,dermnet,psoriasis,psoriasis,0.4405
+psoriasis-scalp-2.jpg,dermnet,psoriasis,psoriasis,0.979
+psoriasis-scalp-79.jpg,dermnet,psoriasis,psoriasis,0.8307
+Psoriasis-inversus-26.jpg,dermnet,psoriasis,tinea,0.6029
+psoriasis-scalp-18.jpg,dermnet,psoriasis,psoriasis,0.6746
+Psoriasis-inversus-30.jpg,dermnet,psoriasis,tinea,0.4586
+Psoriasis-Chronic-Plaque-116.jpg,dermnet,psoriasis,psoriasis,0.6284
+Psoriasis-Chronic-Plaque-138.jpg,dermnet,psoriasis,psoriasis,0.971
+Psoriasis-Chronic-Plaque-161.jpg,dermnet,psoriasis,psoriasis,0.7079
+psoriasis-scalp-96.jpg,dermnet,psoriasis,psoriasis,0.9049
+tinea-primary-lesion-58.jpg,dermnet,tinea,tinea,0.9766
+tinea-primary-lesion-33.jpg,dermnet,tinea,tinea,0.9522
+tinea-primary-lesion-12.jpg,dermnet,tinea,tinea,0.9817
+tinea-beard-3.jpg,dermnet,tinea,bacterial_infection,0.3818
+tinea-primary-lesion-60.jpg,dermnet,tinea,psoriasis,0.7497
+tinea-body-136.jpg,dermnet,tinea,tinea,0.9106
+tinea-body-152.jpg,dermnet,tinea,herpes_simplex,0.724
+tinea-primary-lesion-8.jpg,dermnet,tinea,tinea,0.7484
+tinea-body-144.jpg,dermnet,tinea,tinea,0.5933
+tinea-face-26.jpg,dermnet,tinea,tinea,0.9855
+tinea-body-171.jpg,dermnet,tinea,tinea,0.9682
+tinea-face-8.jpg,dermnet,tinea,rosacea,0.4424
+tinea-incognito-4.jpg,dermnet,tinea,tinea,0.4795
+tinea-incognito-28.jpg,dermnet,tinea,herpes_simplex,0.8998
+tinea-primary-lesion-61.jpg,dermnet,tinea,psoriasis,0.7421
+tinea-body-18.jpg,dermnet,tinea,warts_molluscum,0.6741
+tinea-incognito-25.jpg,dermnet,tinea,tinea,0.929
+tinea-face-22.jpg,dermnet,tinea,tinea,0.4718
+tinea-primary-lesion-10.jpg,dermnet,tinea,warts_molluscum,0.5152
+tinea-incognito-48.jpg,dermnet,tinea,tinea,0.6051
+tinea-body-19.jpg,dermnet,tinea,tinea,0.6935
+tinea-body-91.jpg,dermnet,tinea,eczema_dermatitis,0.7238
+tinea-primary-lesion-42.jpg,dermnet,tinea,tinea,0.7357
+tinea-face-1.jpg,dermnet,tinea,rosacea,0.5635
+tinea-primary-lesion-32.jpg,dermnet,tinea,tinea,0.8919
+tinea-body-94.jpg,dermnet,tinea,tinea,0.8957
+tinea-face-64.jpg,dermnet,tinea,lupus,0.8079
+tinea-body-196.jpg,dermnet,tinea,tinea,0.8878
+tinea-face-14.jpg,dermnet,tinea,herpes_simplex,0.5263
+tinea-body-143.jpg,dermnet,tinea,tinea,0.9492
+tinea-body-95.jpg,dermnet,tinea,tinea,0.7554
+tinea-primary-lesion-29.jpg,dermnet,tinea,tinea,0.9413
+tinea-incognito-62.jpg,dermnet,tinea,tinea,0.7442
+tinea-body-142.jpg,dermnet,tinea,tinea,0.9017
+tinea-body-173.jpg,dermnet,tinea,tinea,0.767
+impetigo-36.jpg,dermnet,bacterial_infection,bacterial_infection,0.5935
+Folliculitis-7.jpg,dermnet,bacterial_infection,rosacea,0.4311
+impetigo-39.jpg,dermnet,bacterial_infection,bacterial_infection,0.8924
+impetigo-69.jpg,dermnet,bacterial_infection,bacterial_infection,0.9311
+Furuncles-Carbuncles-24.jpg,dermnet,bacterial_infection,bacterial_infection,0.5576
+impetigo-31.jpg,dermnet,bacterial_infection,bacterial_infection,0.5411
+impetigo-2.jpg,dermnet,bacterial_infection,bacterial_infection,0.2867
+Sycosis-Barbae-Chin-2.jpg,dermnet,bacterial_infection,eczema_dermatitis,0.2788
+Sycosis-Barbae-10.jpg,dermnet,bacterial_infection,eczema_dermatitis,0.3677
+Furuncles-Carbuncles-2.jpg,dermnet,bacterial_infection,keratinocyte_carcinoma,0.5301
+impetigo-35.jpg,dermnet,bacterial_infection,bacterial_infection,0.4172
+impetigo-52.jpg,dermnet,bacterial_infection,warts_molluscum,0.5111
+Staphylococcal-Folliculitis-12.jpg,dermnet,bacterial_infection,seborrheic_dermatitis,0.5015
+impetigo-30.jpg,dermnet,bacterial_infection,bacterial_infection,0.4323
+impetigo-72.jpg,dermnet,bacterial_infection,herpes_simplex,0.6468
+impetigo-23.jpg,dermnet,bacterial_infection,bacterial_infection,0.9116
+impetigo-9.jpg,dermnet,bacterial_infection,bacterial_infection,0.8817
+impetigo-74.jpg,dermnet,bacterial_infection,herpes_simplex,0.381
+impetigo-28.jpg,dermnet,bacterial_infection,tinea,0.715
+impetigo-16.jpg,dermnet,bacterial_infection,bacterial_infection,0.9816
+Staphylococcal-Folliculitis-20.jpg,dermnet,bacterial_infection,bacterial_infection,0.3834
+Furuncles-Carbuncles-10.jpg,dermnet,bacterial_infection,bacterial_infection,0.9864
+impetigo-17.jpg,dermnet,bacterial_infection,bacterial_infection,0.9254
+Staphylococcal-Folliculitis-15.jpg,dermnet,bacterial_infection,bacterial_infection,0.8903
+Folliculitis-26.jpg,dermnet,bacterial_infection,melanoma,0.7754
+herpes-cutaneous-53.jpg,dermnet,herpes_simplex,herpes_simplex,0.9173
+herpes-cutaneous-49.jpg,dermnet,herpes_simplex,herpes_simplex,0.6257
+herpes-cutaneous-27.jpg,dermnet,herpes_simplex,herpes_simplex,0.9833
+herpes-cutaneous-68.jpg,dermnet,herpes_simplex,warts_molluscum,0.314
+herpes-type-1-recurrent-64.jpg,dermnet,herpes_simplex,herpes_simplex,0.7297
+herpes-type-1-primary-31.jpg,dermnet,herpes_simplex,lupus,0.6654
+herpes-type-1-recurrent-20.jpg,dermnet,herpes_simplex,herpes_simplex,0.6431
+herpes-cutaneous-126.jpg,dermnet,herpes_simplex,herpes_simplex,0.9974
+herpes-type-1-primary-51.jpg,dermnet,herpes_simplex,herpes_simplex,0.9155
+herpes-cutaneous-82.jpg,dermnet,herpes_simplex,herpes_simplex,0.6004
+herpes-cutaneous-31.jpg,dermnet,herpes_simplex,herpes_simplex,0.5666
+herpes-type-1-primary-52.jpg,dermnet,herpes_simplex,herpes_simplex,0.9469
+herpes-simplex-24.jpg,dermnet,herpes_simplex,herpes_simplex,0.976
+herpes-cutaneous-135.jpg,dermnet,herpes_simplex,perioral_dermatitis,0.4613
+herpes-type-1-recurrent-32.jpg,dermnet,herpes_simplex,herpes_simplex,0.9984
+herpes-cutaneous-47.jpg,dermnet,herpes_simplex,herpes_simplex,0.9288
+herpes-simplex-45.jpg,dermnet,herpes_simplex,herpes_simplex,0.9931
+herpes-cutaneous-60.jpg,dermnet,herpes_simplex,perioral_dermatitis,0.8166
+herpes-simplex-42.jpg,dermnet,herpes_simplex,benign_growth,0.4721
+herpes-cutaneous-33.jpg,dermnet,herpes_simplex,keratinocyte_carcinoma,0.8051
+herpes-type-1-recurrent-16.jpg,dermnet,herpes_simplex,herpes_simplex,0.9462
+herpes-cutaneous-120.jpg,dermnet,herpes_simplex,herpes_simplex,0.9608
+herpes-simplex-32.jpg,dermnet,herpes_simplex,herpes_simplex,0.9664
+herpes-cutaneous-41.jpg,dermnet,herpes_simplex,herpes_simplex,0.9752
+herpes-simplex-27.jpg,dermnet,herpes_simplex,warts_molluscum,0.6852
+herpes-type-1-recurrent-44.jpg,dermnet,herpes_simplex,herpes_simplex,0.999
+herpes-type-1-recurrent-86.jpg,dermnet,herpes_simplex,herpes_simplex,0.9982
+herpes-type-1-primary-42.jpg,dermnet,herpes_simplex,acne,0.7686
+herpes-simplex-7.jpg,dermnet,herpes_simplex,herpes_simplex,0.9583
+herpes-cutaneous-136.jpg,dermnet,herpes_simplex,perioral_dermatitis,0.6443
+herpes-cutaneous-75.jpg,dermnet,herpes_simplex,herpes_simplex,0.9039
+herpes-type-1-recurrent-56.jpg,dermnet,herpes_simplex,perioral_dermatitis,0.8193
+herpes-type-1-primary-53.jpg,dermnet,herpes_simplex,herpes_simplex,0.9932
+herpes-simplex-33.jpg,dermnet,herpes_simplex,herpes_simplex,0.9871
+herpes-cutaneous-29.jpg,dermnet,herpes_simplex,herpes_simplex,0.5974
+herpes-simplex-35.jpg,dermnet,herpes_simplex,herpes_simplex,0.8531
+herpes-type-1-primary-68.jpg,dermnet,herpes_simplex,herpes_simplex,0.9005
+herpes-cutaneous-6.jpg,dermnet,herpes_simplex,warts_molluscum,0.4209
+warts-common-102.jpg,dermnet,warts_molluscum,warts_molluscum,0.5812
+warts-common-64.jpg,dermnet,warts_molluscum,warts_molluscum,0.739
+warts-common-108.jpg,dermnet,warts_molluscum,warts_molluscum,0.9732
+warts-common-112.jpg,dermnet,warts_molluscum,warts_molluscum,0.802
+molluscum-contagiosum-143.jpg,dermnet,warts_molluscum,warts_molluscum,0.8238
+molluscum-contagiosum-167.jpg,dermnet,warts_molluscum,psoriasis,0.4288
+molluscum-contagiosum-29.jpg,dermnet,warts_molluscum,warts_molluscum,0.8903
+warts-digitate-32.jpg,dermnet,warts_molluscum,warts_molluscum,0.8105
+warts-flat-18.jpg,dermnet,warts_molluscum,tinea,0.4167
+warts-common-69.jpg,dermnet,warts_molluscum,keratinocyte_carcinoma,0.5722
+warts-digitate-8.jpg,dermnet,warts_molluscum,warts_molluscum,0.6565
+molluscum-contagiosum-138.jpg,dermnet,warts_molluscum,warts_molluscum,0.9261
+warts-common-87.jpg,dermnet,warts_molluscum,warts_molluscum,0.9868
+molluscum-contagiosum-135.jpg,dermnet,warts_molluscum,warts_molluscum,0.9872
+warts-common-65.jpg,dermnet,warts_molluscum,warts_molluscum,0.6905
+warts-common-92.jpg,dermnet,warts_molluscum,warts_molluscum,0.9881
+molluscum-contagiosum-159.jpg,dermnet,warts_molluscum,warts_molluscum,0.9897
+warts-common-50.jpg,dermnet,warts_molluscum,warts_molluscum,0.5104
+warts-common-81.jpg,dermnet,warts_molluscum,warts_molluscum,0.8785
+molluscum-contagiosum-21.jpg,dermnet,warts_molluscum,warts_molluscum,0.9898
+warts-common-33.jpg,dermnet,warts_molluscum,keratinocyte_carcinoma,0.887
+warts-digitate-51.jpg,dermnet,warts_molluscum,warts_molluscum,0.9181
+molluscum-contagiosum-34.jpg,dermnet,warts_molluscum,warts_molluscum,0.7716
+warts-common-111.jpg,dermnet,warts_molluscum,warts_molluscum,0.8195
+molluscum-contagiosum-97.jpg,dermnet,warts_molluscum,warts_molluscum,0.9608
+warts-flat-24.jpg,dermnet,warts_molluscum,warts_molluscum,0.964
+molluscum-contagiosum-32.jpg,dermnet,warts_molluscum,warts_molluscum,0.8504
+warts-digitate-36.jpg,dermnet,warts_molluscum,warts_molluscum,0.769
+warts-flat-19.jpg,dermnet,warts_molluscum,tinea,0.6716
+warts-common-40.jpg,dermnet,warts_molluscum,warts_molluscum,0.8826
+warts-common-12.jpg,dermnet,warts_molluscum,warts_molluscum,0.9159
+warts-flat-38.jpg,dermnet,warts_molluscum,warts_molluscum,0.9856
+molluscum-contagiosum-155.jpg,dermnet,warts_molluscum,warts_molluscum,0.7632
+warts-digitate-40.jpg,dermnet,warts_molluscum,warts_molluscum,0.9957
+warts-common-78.jpg,dermnet,warts_molluscum,warts_molluscum,0.9734
+lentigo-adults-75.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.9614
+sun-damaged-skin-127.jpg,dermnet,hyperpigmentation,rosacea,0.4106
+sun-damaged-skin-96.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.41
+lentigo-adults-51.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.6906
+sun-damaged-skin-50.jpg,dermnet,hyperpigmentation,tinea,0.7885
+sun-damaged-skin-20.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.5479
+lentigo-adults-73.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.3131
+melasma-36.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.4594
+sun-damaged-skin-104.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.3634
+sun-damaged-skin-45.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.4371
+melasma-3.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.5089
+melasma-10.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.9407
+post-inflammatory-hyperpigmentation-1.jpg,dermnet,hyperpigmentation,eczema_dermatitis,0.3804
+sun-damaged-skin-38.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.7966
+sun-damaged-skin-21.jpg,dermnet,hyperpigmentation,acne,0.889
+sun-damaged-skin-120.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.9558
+lentigo-adults-53.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.9653
+sun-damaged-skin-51.jpg,dermnet,hyperpigmentation,warts_molluscum,0.2112
+sun-damaged-skin-9.jpg,dermnet,hyperpigmentation,acne,0.3571
+lentigo-adults-56.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.9584
+sun-damaged-skin-23.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.8585
+melasma-14.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.7952
+sun-damaged-skin-5.jpg,dermnet,hyperpigmentation,rosacea,0.3616
+lentigo-adults-82.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.8247
+lentigo-adults-16.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.5382
+sun-damaged-skin-124.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.8599
+lentigo-adults-68.jpg,dermnet,hyperpigmentation,seborrheic_dermatitis,0.2784
+sun-damaged-skin-94.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.639
+lentigo-adults-32.jpg,dermnet,hyperpigmentation,melanoma,0.4827
+sun-damaged-skin-26.jpg,dermnet,hyperpigmentation,tinea,0.6271
+sun-damaged-skin-22.jpg,dermnet,hyperpigmentation,acne,0.4228
+lentigo-adults-89.jpg,dermnet,hyperpigmentation,perioral_dermatitis,0.5595
+sun-damaged-skin-24.jpg,dermnet,hyperpigmentation,warts_molluscum,0.1965
+sun-damaged-skin-65.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.9286
+sun-damaged-skin-10.jpg,dermnet,hyperpigmentation,hyperpigmentation,0.9673
+vitiligo-34.jpg,dermnet,vitiligo,vitiligo,0.9586
+vitiligo-38.jpg,dermnet,vitiligo,tinea,0.5234
+vitiligo-19.jpg,dermnet,vitiligo,hyperpigmentation,0.9027
+vitiligo-12.jpg,dermnet,vitiligo,vitiligo,0.604
+vitiligo-11.jpg,dermnet,vitiligo,vitiligo,0.9473
+vitiligo-7.jpg,dermnet,vitiligo,hyperpigmentation,0.4951
+vitiligo-40.jpg,dermnet,vitiligo,vitiligo,0.8147
+vitiligo-54.jpg,dermnet,vitiligo,vitiligo,0.5759
+lupus-acute-32.jpg,dermnet,lupus,lupus,0.796
+lupus-acute-53.jpg,dermnet,lupus,rosacea,0.9433
+lupus-chronic-cutaneous-112.jpg,dermnet,lupus,rosacea,0.4138
+lupus-chronic-cutaneous-88.jpg,dermnet,lupus,lupus,0.3288
+lupus-chronic-cutaneous-31.jpg,dermnet,lupus,lupus,0.5904
+lupus-acute-31.jpg,dermnet,lupus,rosacea,0.8729
+lupus-acute-40.jpg,dermnet,lupus,lupus,0.7246
+lupus-chronic-cutaneous-73.jpg,dermnet,lupus,lupus,0.8046
+lupus-chronic-cutaneous-12.jpg,dermnet,lupus,lupus,0.672
+lupus-chronic-cutaneous-141.jpg,dermnet,lupus,rosacea,0.778
+lupus-chronic-cutaneous-57.jpg,dermnet,lupus,lupus,0.9044
+lupus-chronic-cutaneous-18.jpg,dermnet,lupus,seborrheic_dermatitis,0.7387
+lupus-chronic-cutaneous-110.jpg,dermnet,lupus,lupus,0.8992
+lupus-chronic-cutaneous-34.jpg,dermnet,lupus,rosacea,0.7407
+lupus-chronic-cutaneous-80.jpg,dermnet,lupus,lupus,0.8142
+lupus-chronic-cutaneous-30.jpg,dermnet,lupus,bacterial_infection,0.3877
+lupus-chronic-cutaneous-133.jpg,dermnet,lupus,lupus,0.9676
+lupus-acute-34.jpg,dermnet,lupus,lupus,0.9245
+lupus-chronic-cutaneous-126.jpg,dermnet,lupus,rosacea,0.5753
+lupus-chronic-cutaneous-43.jpg,dermnet,lupus,actinic_keratosis,0.496
+lupus-chronic-cutaneous-113.jpg,dermnet,lupus,rosacea,0.7214
+lupus-chronic-cutaneous-47.jpg,dermnet,lupus,keratinocyte_carcinoma,0.7157
+lupus-acute-11.jpg,dermnet,lupus,lupus,0.5645
+lupus-acute-9.jpg,dermnet,lupus,rosacea,0.7486
+lupus-chronic-cutaneous-21.jpg,dermnet,lupus,lupus,0.736
+lupus-chronic-cutaneous-71.jpg,dermnet,lupus,lupus,0.9259
+lupus-chronic-cutaneous-69.jpg,dermnet,lupus,lupus,0.8988
+lupus-chronic-cutaneous-15.jpg,dermnet,lupus,herpes_simplex,0.7143
+lupus-chronic-cutaneous-20.jpg,dermnet,lupus,lupus,0.5623
+lupus-acute-54.jpg,dermnet,lupus,lupus,0.7568
+actinic-keratosis-horn-5.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.8923
+actinic-keratosis-arm-2.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.7667
+actinic-keratosis-face-31.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.9107
+actinic-keratosis-face-10.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.7062
+actinic-keratosis-hand-11.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.5344
+actinic-keratosis-lesion-51.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.9905
+actinic-keratosis-pigmented-2.jpg,dermnet,actinic_keratosis,hyperpigmentation,0.7717
+actinic-keratosis-5FU-12.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.5681
+actinic-keratosis-horn-3.jpg,dermnet,actinic_keratosis,warts_molluscum,0.468
+actinic-keratosis-face-46.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.5821
+actinic-keratosis-nose-1.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.7341
+actinic-keratosis-lesion-46.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.9869
+actinic-keratosis-ear-15.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.7443
+actinic-keratosis-horn-26.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.4338
+actinic-keratosis-ear-12.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.6835
+actinic-keratosis-face-53.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.9514
+actinic-keratosis-lesion-45.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.8981
+actinic-keratosis-horn-20.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.6605
+actinic-keratosis-lesion-15.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.9456
+actinic-keratosis-lesion-52.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.7958
+actinic-keratosis-lesion-4.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.9267
+actinic-keratosis-lesion-24.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.8462
+actinic-keratosis-trunk-3.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.9379
+actinic-keratosis-5FU-38.jpg,dermnet,actinic_keratosis,bacterial_infection,0.9116
+actinic-keratosis-5FU-11.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.4704
+actinic-keratosis-face-59.jpg,dermnet,actinic_keratosis,lupus,0.6103
+actinic-keratosis-lesion-37.jpg,dermnet,actinic_keratosis,hyperpigmentation,0.5486
+actinic-keratosis-5FU-8.jpg,dermnet,actinic_keratosis,hyperpigmentation,0.5938
+actinic-keratosis-5FU-21.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.9166
+actinic-keratosis-5FU-52.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.8135
+actinic-keratosis-face-25.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.978
+actinic-keratosis-ear-9.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.7426
+actinic-keratosis-hand-35.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.6276
+actinic-keratosis-5FU-42.jpg,dermnet,actinic_keratosis,acne,0.4527
+actinic-keratosis-face-40.jpg,dermnet,actinic_keratosis,keratinocyte_carcinoma,0.5019
+actinic-keratosis-lesion-43.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.5572
+actinic-keratosis-face-45.jpg,dermnet,actinic_keratosis,actinic_keratosis,0.9863
+actinic-keratosis-horn-9.jpg,dermnet,actinic_keratosis,warts_molluscum,0.574
+basal-cell-carcinoma-pigmented-26.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.9726
+basal-cell-carcinoma-nose-60.jpg,dermnet,keratinocyte_carcinoma,rosacea,0.4025
+basal-cell-carcinoma-nose-68.jpg,dermnet,keratinocyte_carcinoma,herpes_simplex,0.4565
+squamous-cell-carcinoma-hand-arm-7.jpg,dermnet,keratinocyte_carcinoma,actinic_keratosis,0.8897
+basal-cell-carcinoma-nose-29.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.4477
+basal-cell-carcinoma-lesion-134.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.9895
+basal-cell-carcinoma-surgery-4.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.8802
+basal-cell-carcinoma-nose-10.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.6419
+basal-cell-carcinoma-lid-34.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.9557
+basal-cell-carcinoma-lesion-106.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.7818
+squamous-cell-carcinoma-lesion-26.jpg,dermnet,keratinocyte_carcinoma,actinic_keratosis,0.5726
+basal-cell-carcinoma-lesion-30.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.908
+basal-cell-carcinoma-superficial-33.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.9324
+basal-cell-carcinoma-trunk-ext-4.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.2677
+basal-cell-carcinoma-lesion-122.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.8438
+basal-cell-carcinoma-face-35.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.9691
+basal-cell-carcinoma-superficial-51.jpg,dermnet,keratinocyte_carcinoma,eczema_dermatitis,0.5199
+squamous-cell-carcinoma-ear-6.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.7221
+squamous-cell-carcinoma-lip-6.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.674
+basal-cell-carcinoma-aldara-4.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.625
+basal-cell-carcinoma-ear-32.jpg,dermnet,keratinocyte_carcinoma,hyperpigmentation,0.5468
+basal-cell-carcinoma-face-18.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.9962
+basal-cell-carcinoma-lip-2.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.8158
+basal-cell-carcinoma-pigmented-65.jpg,dermnet,keratinocyte_carcinoma,melanoma,0.961
+squamous-cell-carcinoma-face-10.jpg,dermnet,keratinocyte_carcinoma,rosacea,0.4862
+basal-cell-carcinoma-lesion-94.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.5627
+basal-cell-carcinoma-lesion-107.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.8456
+basal-cell-carcinoma-pigmented-9.jpg,dermnet,keratinocyte_carcinoma,melanoma,0.7449
+squamous-cell-carcinoma-lesion-27.jpg,dermnet,keratinocyte_carcinoma,actinic_keratosis,0.8346
+squamous-cell-carcinoma-lip-9.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.3948
+basal-cell-carcinoma-lesion-44.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.9461
+basal-cell-carcinoma-superficial-34.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.9233
+squamous-cell-carcinoma-lesion-14.jpg,dermnet,keratinocyte_carcinoma,actinic_keratosis,0.8904
+basal-cell-carcinoma-trunk-ext-3.jpg,dermnet,keratinocyte_carcinoma,benign_growth,0.5432
+basal-cell-carcinoma-superficial-24.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.8228
+basal-cell-carcinoma-superficial-48.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.5936
+squamous-cell-carcinoma-ear-22.jpg,dermnet,keratinocyte_carcinoma,keratinocyte_carcinoma,0.5749
+malignant-melanoma-158.jpg,dermnet,melanoma,melanoma,0.914
+malignant-melanoma-103.jpg,dermnet,melanoma,melanoma,0.6846
+malignant-melanoma-100.jpg,dermnet,melanoma,keratinocyte_carcinoma,0.4343
+lentigo-maligna-15.jpg,dermnet,melanoma,melanoma,0.9452
+malignant-melanoma-175.jpg,dermnet,melanoma,melanoma,0.8661
+malignant-melanoma-1.jpg,dermnet,melanoma,benign_growth,0.7233
+malignant-melanoma-81.jpg,dermnet,melanoma,herpes_simplex,0.5774
+malignant-melanoma-133.jpg,dermnet,melanoma,warts_molluscum,0.282
+malignant-melanoma-19.jpg,dermnet,melanoma,melanoma,0.3152
+lentigo-maligna-2.jpg,dermnet,melanoma,melanoma,0.8941
+malignant-melanoma-99.jpg,dermnet,melanoma,benign_growth,0.6027
+malignant-melanoma-92.jpg,dermnet,melanoma,melanoma,0.5046
+malignant-melanoma-149.jpg,dermnet,melanoma,melanoma,0.8948
+malignant-melanoma-10.jpg,dermnet,melanoma,melanoma,0.9611
+malignant-melanoma-90.jpg,dermnet,melanoma,benign_growth,0.4211
+malignant-melanoma-179.jpg,dermnet,melanoma,melanoma,0.7997
+malignant-melanoma-136.jpg,dermnet,melanoma,melanoma,0.9706
+malignant-melanoma-182.jpg,dermnet,melanoma,melanoma,0.9614
+malignant-melanoma-134.jpg,dermnet,melanoma,melanoma,0.8548
+malignant-melanoma-88.jpg,dermnet,melanoma,melanoma,0.9574
+seborrheic-keratosis-irritated-124.jpg,dermnet,benign_growth,benign_growth,0.8581
+sebaceous-hyperplasia-70.jpg,dermnet,benign_growth,benign_growth,0.2604
+seborrheic-keratosis-irritated-169.jpg,dermnet,benign_growth,keratinocyte_carcinoma,0.877
+seborrheic-keratosis-irritated-144.jpg,dermnet,benign_growth,benign_growth,0.7605
+seborrheic-keratosis-irritated-114.jpg,dermnet,benign_growth,eczema_dermatitis,0.3624
+seborrheic-keratoses-ruff-112.jpg,dermnet,benign_growth,melanoma,0.3939
+seborrheic-keratoses-smooth-14.jpg,dermnet,benign_growth,benign_growth,0.5631
+seborrheic-keratosis-irritated-32.jpg,dermnet,benign_growth,benign_growth,0.9683
+melanocytic-nevi-76.jpg,dermnet,benign_growth,benign_growth,0.4269
+seborrheic-keratosis-irritated-102.jpg,dermnet,benign_growth,keratinocyte_carcinoma,0.6724
+seborrheic-keratoses-ruff-110.jpg,dermnet,benign_growth,benign_growth,0.9891
+seborrheic-keratoses-ruff-111.jpg,dermnet,benign_growth,melanoma,0.7886
+melanocytic-nevi-89.jpg,dermnet,benign_growth,keratinocyte_carcinoma,0.6051
+seborrheic-keratosis-irritated-176.jpg,dermnet,benign_growth,benign_growth,0.965
+seborrheic-keratoses-ruff-116.jpg,dermnet,benign_growth,benign_growth,0.9775
+seborrheic-keratoses-smooth-28.jpg,dermnet,benign_growth,benign_growth,0.9512
+melanocytic-nevi-81.jpg,dermnet,benign_growth,benign_growth,0.9398
+skin-tags-polyps-29.jpg,dermnet,benign_growth,benign_growth,0.8987
+sebaceous-hyperplasia-61.jpg,dermnet,benign_growth,warts_molluscum,0.3757
+seborrheic-keratoses-ruff-114.jpg,dermnet,benign_growth,melanoma,0.513
+seborrheic-keratoses-smooth-106.jpg,dermnet,benign_growth,benign_growth,0.9965
+seborrheic-keratosis-irritated-30.jpg,dermnet,benign_growth,keratinocyte_carcinoma,0.8643
+seborrheic-keratoses-smooth-55.jpg,dermnet,benign_growth,benign_growth,0.9787
+seborrheic-keratosis-irritated-33.jpg,dermnet,benign_growth,keratinocyte_carcinoma,0.8029
+seborrheic-keratoses-smooth-125.jpg,dermnet,benign_growth,benign_growth,0.9896
+melanocytic-nevi-99.jpg,dermnet,benign_growth,benign_growth,0.5114
+seborrheic-keratosis-irritated-137.jpg,dermnet,benign_growth,acne,0.2827
+seborrheic-keratosis-irritated-157.jpg,dermnet,benign_growth,keratinocyte_carcinoma,0.7553
+seborrheic-keratoses-ruff-11.jpg,dermnet,benign_growth,benign_growth,0.7452
+sebaceous-hyperplasia-30.jpg,dermnet,benign_growth,keratinocyte_carcinoma,0.9309
+seborrheic-keratoses-smooth-98.jpg,dermnet,benign_growth,benign_growth,0.9908
+melanocytic-nevi-8.jpg,dermnet,benign_growth,melanoma,0.5613
+seborrheic-keratoses-ruff-13.jpg,dermnet,benign_growth,benign_growth,0.9285
+seborrheic-keratoses-smooth-46.jpg,dermnet,benign_growth,benign_growth,0.9941
+seborrheic-keratoses-ruff-89.jpg,dermnet,benign_growth,benign_growth,0.9269
+seborrheic-keratosis-irritated-110.jpg,dermnet,benign_growth,benign_growth,0.9376
+seborrheic-keratoses-smooth-116.jpg,dermnet,benign_growth,benign_growth,0.9839
+images - 2020-04-26T180057.894.jpg,web,acne,vitiligo,0.804
+images - 2020-04-26T184130.847.jpg,web,acne,acne,0.9863
+images - 2020-04-26T184142.708.jpg,web,acne,acne,0.3993
+images - 2020-04-26T180113.781.jpg,web,acne,acne,0.7728
+images - 2020-04-26T185952.497.jpg,web,acne,acne,0.9891
+images - 2020-04-26T180030.603.jpg,web,acne,acne,0.7145
+images - 2020-04-26T184139.881.jpg,web,acne,acne,0.9777
+images - 2020-04-26T184152.962.jpg,web,acne,acne,0.7207
+images - 2020-04-26T185956.167.jpg,web,acne,acne,0.8732
+images - 2020-04-26T190010.478.jpg,web,acne,acne,0.9735
+images - 2020-04-26T180054.703.jpg,web,acne,acne,0.5328
+images - 2020-04-26T185951.814.jpg,web,acne,melanoma,0.8119
+images - 2020-04-26T180118.781.jpg,web,acne,acne,0.4602
+2Q__ (23).jpg,web,acne,acne,0.9968
+images - 2020-04-26T180050.567.jpg,web,acne,vitiligo,0.7247
+images (76).jpg,web,acne,acne,0.9543
+Z (23).jpg,web,acne,acne,0.9636
+images (69).jpg,web,acne,acne,0.5303
+9k_ (18).jpg,web,acne,acne,0.9917
+images (17).jpg,web,acne,acne,0.9776
+Z (21).jpg,web,acne,acne,0.9262
+images - 2020-04-26T205858.132.jpg,web,rosacea,rosacea,0.935
+images - 2020-04-26T205744.085.jpg,web,rosacea,rosacea,0.7362
+images (80).jpg,web,rosacea,rosacea,0.993
+images - 2020-04-26T205634.867.jpg,web,rosacea,rosacea,0.9783
+images - 2020-04-26T205627.753.jpg,web,rosacea,rosacea,0.9609
+images - 2020-04-26T205649.773.jpg,web,rosacea,rosacea,0.9844
+images - 2020-04-26T205743.629.jpg,web,rosacea,rosacea,0.7311
+images - 2020-04-26T205703.271.jpg,web,rosacea,rosacea,0.9508
+images - 2020-04-26T205816.679.jpg,web,rosacea,rosacea,0.9993
+images - 2020-04-26T205736.258.jpg,web,rosacea,rosacea,0.4282
+images - 2020-04-26T205644.906.jpg,web,rosacea,rosacea,0.8419
+images - 2020-04-26T205648.853.jpg,web,rosacea,acne,0.9862
+images (37).jpg,web,rosacea,rosacea,0.9628
+images - 2020-04-26T205750.765.jpg,web,rosacea,rosacea,0.7611
+Z (7).jpg,web,rosacea,rosacea,0.9857
+images - 2020-04-26T205841.837.jpg,web,rosacea,melanoma,0.7097
+images - 2020-04-26T205749.389.jpg,web,rosacea,rosacea,0.8088
+images - 2020-04-26T205607.032.jpg,web,rosacea,rosacea,0.585
+images - 2020-04-26T205605.207.jpg,web,rosacea,acne,0.7671
+Z (5).jpg,web,rosacea,rosacea,0.811
+images - 2020-04-26T205843.468.jpg,web,rosacea,rosacea,0.9817
+images - 2020-04-26T205719.048.jpg,web,rosacea,rosacea,0.9775
+images (86).jpg,web,psoriasis,psoriasis,0.7656
+images - 2020-04-26T194352.134.jpg,web,psoriasis,psoriasis,0.9971
+images - 2020-04-26T194409.603.jpg,web,psoriasis,psoriasis,0.9686
+images (64).jpg,web,psoriasis,psoriasis,0.3374
+images - 2020-04-26T193956.319.jpg,web,psoriasis,psoriasis,0.7111
+images (44).jpg,web,psoriasis,psoriasis,0.8323
+images (8).jpg,web,psoriasis,psoriasis,0.9668
+images - 2020-04-26T193941.756.jpg,web,psoriasis,psoriasis,0.9622
+images - 2020-04-26T194017.122.jpg,web,psoriasis,psoriasis,0.9674
+images - 2020-04-26T194049.870.jpg,web,psoriasis,psoriasis,0.9263
+images - 2020-04-26T193329.808.jpg,web,psoriasis,psoriasis,0.9828
+9k_ (15).jpg,web,psoriasis,psoriasis,0.9778
+images - 2020-04-26T194111.905.jpg,web,psoriasis,psoriasis,0.9552
+images - 2020-04-26T194019.940.jpg,web,psoriasis,psoriasis,0.9813
+9k_ (7).jpg,web,psoriasis,psoriasis,0.9947
+9k_ (17).jpg,web,psoriasis,psoriasis,0.9908
+Z (4).jpg,web,psoriasis,psoriasis,0.9575
+images - 2020-04-26T194129.603.jpg,web,psoriasis,psoriasis,0.9405
+images - 2020-04-26T194140.228.jpg,web,psoriasis,psoriasis,0.9991
+images - 2020-04-26T194044.690.jpg,web,psoriasis,psoriasis,0.8117
+images - 2020-04-26T194124.390.jpg,web,psoriasis,psoriasis,0.4396
+images - 2020-04-26T194310.315.jpg,web,psoriasis,psoriasis,0.9945
+images - 2020-04-26T194436.297.jpg,web,psoriasis,psoriasis,0.9708
+images - 2020-04-26T194252.685.jpg,web,psoriasis,psoriasis,0.7137
+images - 2020-04-26T194432.072.jpg,web,psoriasis,psoriasis,0.5147
+images (82).jpg,web,psoriasis,psoriasis,0.9695
+images - 2020-04-26T194058.468.jpg,web,psoriasis,psoriasis,0.9731
+2Q__ (12).jpg,web,psoriasis,psoriasis,0.9684
+images - 2020-04-26T194330.115.jpg,web,psoriasis,psoriasis,0.9955
+images - 2020-04-26T194414.628.jpg,web,psoriasis,psoriasis,0.6877
+images - 2020-04-26T194336.395.jpg,web,psoriasis,psoriasis,0.7088
+2Q__ (8).jpg,web,vitiligo,vitiligo,0.9763
+images - 2020-04-26T220320.984.jpg,web,vitiligo,vitiligo,0.9707
+images - 2020-04-26T220113.675.jpg,web,vitiligo,vitiligo,0.9728
+images (32).jpg,web,vitiligo,vitiligo,0.9061
+images - 2020-04-26T220147.276.jpg,web,vitiligo,vitiligo,0.826
+images - 2020-04-26T220317.945.jpg,web,vitiligo,psoriasis,0.6551
+images - 2020-04-26T220330.855.jpg,web,vitiligo,vitiligo,0.9434
+images (79).jpg,web,vitiligo,vitiligo,0.9782
+images - 2020-04-26T220213.614.jpg,web,vitiligo,vitiligo,0.5788
+images - 2020-04-26T220130.676.jpg,web,vitiligo,vitiligo,0.9581
+images - 2020-04-26T220224.994.jpg,web,vitiligo,vitiligo,0.9965
+images - 2020-04-26T220126.227.jpg,web,vitiligo,vitiligo,0.9951
+images (54).jpg,web,vitiligo,vitiligo,0.9963
+images - 2020-04-26T220115.292.jpg,web,vitiligo,vitiligo,0.8799
+images - 2020-04-26T220251.957.jpg,web,vitiligo,vitiligo,0.9926
+images (86).jpg,web,vitiligo,vitiligo,0.99
+images - 2020-04-26T220131.917.jpg,web,vitiligo,vitiligo,0.4356
+images - 2020-04-26T220132.769.jpg,web,vitiligo,vitiligo,0.9617
+images (63).jpg,web,vitiligo,vitiligo,0.8837
+images - 2020-04-26T220257.154.jpg,web,vitiligo,vitiligo,0.3683
+images - 2020-04-26T220119.081.jpg,web,vitiligo,vitiligo,0.9473
+images (36).jpg,web,vitiligo,vitiligo,0.9286
+images - 2020-04-26T203033.138.jpg,web,melanoma,melanoma,0.983
+images - 2020-04-26T202817.124.jpg,web,melanoma,melanoma,0.5663
+images - 2020-04-26T202831.289.jpg,web,melanoma,melanoma,0.99
+images (16).jpg,web,melanoma,melanoma,0.7434
+images - 2020-04-26T202830.390.jpg,web,melanoma,acne,0.5807
+images - 2020-04-26T202934.918.jpg,web,melanoma,melanoma,0.9917
+images (78).jpg,web,melanoma,melanoma,0.7847
+images - 2020-04-26T202957.627.jpg,web,melanoma,melanoma,0.9978
+images - 2020-04-26T202843.518.jpg,web,melanoma,melanoma,0.9971
+images - 2020-04-26T202707.634.jpg,web,melanoma,benign_growth,0.4928
+9k_ (6).jpg,web,melanoma,melanoma,0.997
+images - 2020-04-26T202845.028.jpg,web,melanoma,melanoma,0.9852
+images - 2020-04-26T202750.658.jpg,web,melanoma,melanoma,0.9975
+images - 2020-04-26T202902.955.jpg,web,melanoma,melanoma,0.9634
+images - 2020-04-26T202848.713.jpg,web,melanoma,melanoma,0.9517
+images - 2020-04-26T202838.323.jpg,web,melanoma,psoriasis,0.4538
+images - 2020-04-26T202755.765.jpg,web,melanoma,acne,0.7071
+images (72).jpg,web,melanoma,melanoma,0.9948
+images - 2020-04-26T202758.767.jpg,web,melanoma,melanoma,0.7824
+images (13).jpg,web,melanoma,melanoma,0.994
+images (69).jpg,web,melanoma,melanoma,0.9524
+images - 2020-04-26T203025.267.jpg,web,melanoma,melanoma,0.9457
+Z (6).jpg,web,melanoma,melanoma,0.9993
+images - 2020-04-26T202917.335.jpg,web,melanoma,melanoma,0.9965
+images (23).jpg,web,melanoma,melanoma,0.9924
