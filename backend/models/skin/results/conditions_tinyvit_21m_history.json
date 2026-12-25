@@ -1,0 +1,99 @@
+{
+  "config": {
+    "task": "conditions",
+    "backbone": "tinyvit_21m",
+    "epochs": "8",
+    "batch": "32",
+    "size": "224",
+    "lr": "0.0002",
+    "head_lr": "0.002",
+    "mixup": "0.2",
+    "workers": "0",
+    "seed": "42"
+  },
+  "train_counts": {
+    "acne": 289,
+    "rosacea": 250,
+    "perioral_dermatitis": 81,
+    "eczema_dermatitis": 182,
+    "seborrheic_dermatitis": 59,
+    "psoriasis": 233,
+    "tinea": 185,
+    "bacterial_infection": 125,
+    "herpes_simplex": 177,
+    "warts_molluscum": 185,
+    "hyperpigmentation": 172,
+    "vitiligo": 140,
+    "lupus": 139,
+    "actinic_keratosis": 180,
+    "keratinocyte_carcinoma": 182,
+    "melanoma": 215,
+    "benign_growth": 183
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.4824,
+      "val_loss": 1.7309,
+      "val_accuracy": 0.5039,
+      "val_macro_f1": 0.4484,
+      "minutes": 5.1
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.7802,
+      "val_loss": 1.181,
+      "val_accuracy": 0.6541,
+      "val_macro_f1": 0.6252,
+      "minutes": 10.6
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.5942,
+      "val_loss": 1.0285,
+      "val_accuracy": 0.687,
+      "val_macro_f1": 0.6693,
+      "minutes": 16.1
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.4687,
+      "val_loss": 0.9572,
+      "val_accuracy": 0.7058,
+      "val_macro_f1": 0.6946,
+      "minutes": 21.5
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.397,
+      "val_loss": 0.9075,
+      "val_accuracy": 0.7293,
+      "val_macro_f1": 0.7192,
+      "minutes": 27.3
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.3937,
+      "val_loss": 0.8736,
+      "val_accuracy": 0.7246,
+      "val_macro_f1": 0.7148,
+      "minutes": 32.8
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.3379,
+      "val_loss": 0.8563,
+      "val_accuracy": 0.7355,
+      "val_macro_f1": 0.7259,
+      "minutes": 38.8
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.2417,
+      "val_loss": 0.849,
+      "val_accuracy": 0.7418,
+      "val_macro_f1": 0.7327,
+      "minutes": 44.4
+    }
+  ]
+}

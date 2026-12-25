@@ -1,10 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>frontend</title>
+    <meta name="description" content="SKINORA checks a skin photo, explains what it saw and tracks change over time. Educational use only." />
+    <meta name="theme-color" content="#110d20" />
+    <script>try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem("skinora_look")) || "dark"; } catch { /* dark stays */ }</script>
+    <title>SKINORA</title>
   </head>
   <body>
     <div id="root"></div>

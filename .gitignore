@@ -23,6 +23,8 @@ dist/
 
 # Downloaded datasets and caches
 data/
+!backend/data/
+!backend/data/**
 datasets/
 .cache/
 huggingface_cache/
@@ -40,7 +42,13 @@ outputs/
 .DS_Store
 Thumbs.db
 
-# Model checkpoints
+# Model checkpoints (the final models in backend/models/skin are kept with Git LFS)
 *.pth
 *.pt
 *.ckpt
+!backend/models/skin/*.pt
+
+# Runtime files
+backend/uploads/
+.secret_key
+backend/models/skin/*.pt

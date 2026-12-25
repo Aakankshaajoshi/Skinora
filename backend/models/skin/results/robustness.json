@@ -1,0 +1,38 @@
+{
+  "mild_acne_faces": {
+    "photos": 70,
+    "faces_found": 67,
+    "named_match": 0.7714,
+    "acne_ranked_first": 0.9857,
+    "referral_flag": 0.0
+  },
+  "severe_acne_faces": {
+    "photos": 70,
+    "faces_found": 55,
+    "named_match": 0.7857,
+    "acne_ranked_first": 0.9,
+    "referral_flag": 0.0143
+  },
+  "healthy_hands": {
+    "photos": 70,
+    "faces_found": 9,
+    "named_match": 0.1857,
+    "acne_ranked_first": 0.1857,
+    "referral_flag": 0.1571
+  },
+  "degraded_accuracy": {
+    "clean": 0.6929,
+    "dark": 0.65,
+    "blur": 0.4786,
+    "warm light": 0.6143,
+    "heavy compression": 0.4143
+  },
+  "degraded_photos": 140,
+  "findings": [
+    "Healthy skin: 19% of 70 healthy hand photos still got a named condition, and 16% got a referral flag.",
+    "Blur: accuracy fell from 69% to 48% on blurred photos and to 41% on heavily compressed ones (140 test photos).",
+    "Source: accuracy was 68% on DermNet photos and 91% on the easier web set.",
+    "Skin tone: neither training source records skin tone, so fairness across tones has not been measured.",
+    "Rare classes: seborrheic dermatitis has only 12 test photos and is recognised about a third of the time."
+  ]
+}
